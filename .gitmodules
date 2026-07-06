@@ -1,0 +1,3 @@
+[submodule "submodule_test"]
+	path = submodule_test
+	url = git@gitee.com:aminoy/over_1000_submodule.git
